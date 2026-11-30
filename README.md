@@ -6,6 +6,6 @@
 
 Computer Engineering @ Georgia Tech | Co-Founder @ Cogni | Seeking Summer 2027 SWE Internships
 
-I like building software that does a real job for someone: agents and voice systems. Passionate about system architecture & AI. I built an AI phone-ordering system that ran at three restaurants and handled 400+ calls in two months.
+I like building software that does real work: agents and voice systems. Passionate about system architecture & AI. I built an AI phone-ordering system that ran at three restaurants and handled 400+ calls in two months.
 
 Feel free to reach out on [LinkedIn](https://linkedin.com/in/kenneychen) or [email](mailto:kchen755@gatech.edu).
